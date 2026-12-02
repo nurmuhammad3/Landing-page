@@ -15,6 +15,12 @@ $cards = [$firstPost];
 foreach ($posts as $post) {
     $cards[] = $post + ['url' => '/blog/' . $post['slug']];
 }
+$cardsByDate = static function (array $card): int {
+    $value = trim((string) ($card['published_at'] ?? ''));
+    $timestamp = $value !== '' ? strtotime($value) : false;
+    return $timestamp === false ? 0 : $timestamp;
+};
+usort($cards, static fn(array $a, array $b): int => $cardsByDate($b) <=> $cardsByDate($a));
 ?>
 <!doctype html>
 <html lang="bn">
