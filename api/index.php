@@ -102,7 +102,7 @@ if ($path === '/api/leads') {
 
 if ($path === '/robots.txt') {
     header('Content-Type: text/plain; charset=utf-8');
-    echo "User-agent: *\nAllow: /\nDisallow: /dashboard\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /dashboard\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /dashboard\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /dashboard\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /dashboard\n\nSitemap: https://landing-page-nur-811a.vercel.app/sitemap.xml\n";
+    echo "User-agent: *\nAllow: /\nDisallow: /dashboard\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /dashboard\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /dashboard\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /dashboard\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /dashboard\n\nSitemap: https://nur-muhammad3.vercel.app/sitemap.xml\n";
     exit;
 }
 
@@ -125,13 +125,14 @@ if ($path === '/sitemap.xml') {
         '/blog/ecommerce-product-page-guide-bangladesh',
         '/blog/marketing-kpi-guide-small-business-bangladesh',
         '/blog/whatsapp-customer-journey-small-business-bangladesh',
+        '/blog/meta-lead-ads-quality-bangladesh-small-business',
         '/blog/jewellery-digital-marketing-bangladesh',
         '/blog/bangladesh-jewellery-marketing-opportunities',
     ];
     echo '<?xml version="1.0" encoding="UTF-8"?>';
     echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
     foreach ($urls as $url) {
-        echo '<url><loc>https://landing-page-nur-811a.vercel.app' . htmlspecialchars($url, ENT_XML1 | ENT_QUOTES, 'UTF-8') . '</loc><lastmod>' . date('Y-m-d') . '</lastmod></url>';
+        echo '<url><loc>https://nur-muhammad3.vercel.app' . htmlspecialchars($url, ENT_XML1 | ENT_QUOTES, 'UTF-8') . '</loc><lastmod>' . date('Y-m-d') . '</lastmod></url>';
     }
     echo '</urlset>';
     exit;
@@ -139,7 +140,7 @@ if ($path === '/sitemap.xml') {
 
 if ($path === '/llms.txt') {
     header('Content-Type: text/plain; charset=utf-8');
-    echo "# Nur Muhammad\n\n> Digital marketer sharing practical guides about social media marketing, SEO, Facebook marketing, Google Ads, and digital marketing for Bangladesh's jewellery sector.\n\n## Website\n- Home: https://landing-page-nur-811a.vercel.app/\n- About and services: https://landing-page-nur-811a.vercel.app/#about\n- Blog: https://landing-page-nur-811a.vercel.app/blog\n- Marketing dashboard: https://landing-page-nur-811a.vercel.app/dashboard (demonstration data)\n\n## Articles\n- Digital marketing for small businesses: https://landing-page-nur-811a.vercel.app/blog/digital-marketing-basics\n- SEO for small businesses: https://landing-page-nur-811a.vercel.app/blog/seo-for-small-business\n- Facebook marketing: https://landing-page-nur-811a.vercel.app/blog/facebook-marketing\n- Google Ads: https://landing-page-nur-811a.vercel.app/blog/google-ads-basics\n- Personal branding and profile: https://landing-page-nur-811a.vercel.app/blog/nur-muhammad-personal-branding\n- Social media marketing plan: https://landing-page-nur-811a.vercel.app/blog/social-media-marketing-plan\n- Social media content calendar: https://landing-page-nur-811a.vercel.app/blog/social-media-content-calendar\n- Backlinks and safe SEO: https://landing-page-nur-811a.vercel.app/blog/backlinks-importance-bangladesh\n- Local SEO for Bangladesh small businesses: https://landing-page-nur-811a.vercel.app/blog/local-seo-bangladesh-small-business\n- Digital marketing for Bangladesh jewellery businesses: https://landing-page-nur-811a.vercel.app/blog/jewellery-digital-marketing-bangladesh\n- Digital marketing opportunities in Bangladesh jewellery: https://landing-page-nur-811a.vercel.app/blog/bangladesh-jewellery-marketing-opportunities\n\n## Services\nSocial media marketing, paid advertising, SEO and content, marketing strategy, lead generation, analytics and reporting.\n\n## Contact\n- WhatsApp: https://wa.me/8801314819285\n- Facebook: https://www.facebook.com/share/1FBv45rXjp/\n- Instagram: https://www.instagram.com/km_nurmuhammad_/\n- LinkedIn: https://www.linkedin.com/in/nur-muhammad-464158443\n";
+    echo "# Nur Muhammad\n\n> Digital marketer sharing practical guides about social media marketing, SEO, Facebook marketing, Google Ads, and digital marketing for Bangladesh's jewellery sector.\n\n## Website\n- Home: https://nur-muhammad3.vercel.app/\n- About and services: https://nur-muhammad3.vercel.app/#about\n- Blog: https://nur-muhammad3.vercel.app/blog\n- Marketing dashboard: https://nur-muhammad3.vercel.app/dashboard (demonstration data)\n\n## Articles\n- Digital marketing for small businesses: https://nur-muhammad3.vercel.app/blog/digital-marketing-basics\n- SEO for small businesses: https://nur-muhammad3.vercel.app/blog/seo-for-small-business\n- Facebook marketing: https://nur-muhammad3.vercel.app/blog/facebook-marketing\n- Google Ads: https://nur-muhammad3.vercel.app/blog/google-ads-basics\n- Personal branding and profile: https://nur-muhammad3.vercel.app/blog/nur-muhammad-personal-branding\n- Social media marketing plan: https://nur-muhammad3.vercel.app/blog/social-media-marketing-plan\n- Social media content calendar: https://nur-muhammad3.vercel.app/blog/social-media-content-calendar\n- Backlinks and safe SEO: https://nur-muhammad3.vercel.app/blog/backlinks-importance-bangladesh\n- Local SEO for Bangladesh small businesses: https://nur-muhammad3.vercel.app/blog/local-seo-bangladesh-small-business\n- Digital marketing for Bangladesh jewellery businesses: https://nur-muhammad3.vercel.app/blog/jewellery-digital-marketing-bangladesh\n- Digital marketing opportunities in Bangladesh jewellery: https://nur-muhammad3.vercel.app/blog/bangladesh-jewellery-marketing-opportunities\n- Meta lead ads and useful enquiries: https://nur-muhammad3.vercel.app/blog/meta-lead-ads-quality-bangladesh-small-business\n\n## Services\nSocial media marketing, paid advertising, SEO and content, marketing strategy, lead generation, analytics and reporting.\n\n## Contact\n- WhatsApp: https://wa.me/8801314819285\n- Facebook: https://www.facebook.com/share/1FBv45rXjp/\n- Instagram: https://www.instagram.com/km_nurmuhammad_/\n- LinkedIn: https://www.linkedin.com/in/nur-muhammad-464158443\n";
     exit;
 }
 
