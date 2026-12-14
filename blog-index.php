@@ -30,11 +30,11 @@ usort($cards, static fn(array $a, array $b): int => $cardsByDate($b) <=> $cardsB
   <meta name="description" content="Practical digital marketing guides by Nur Muhammad: social media, SEO, Facebook marketing, Google Ads, and Bangladesh jewellery marketing.">
   <meta name="theme-color" content="#f7f8f4">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://landing-page-nur-811a.vercel.app/blog">
+  <link rel="canonical" href="https://nur-muhammad3.vercel.app/blog">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Digital Marketing Blog | Nur Muhammad">
   <meta property="og:description" content="Practical social media, SEO, Facebook marketing, Google Ads, and digital marketing guides, including Bangladesh's jewellery sector.">
-  <meta property="og:url" content="https://landing-page-nur-811a.vercel.app/blog">
+  <meta property="og:url" content="https://nur-muhammad3.vercel.app/blog">
   <title>ডিজিটাল মার্কেটিং ব্লগ | Nur Muhammad</title>
   <link rel="icon" type="image/png" href="/assets/nur-muhammad-logo.png?v=20261120">
   <link rel="preconnect" href="https://fonts.googleapis.com">

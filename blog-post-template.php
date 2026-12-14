@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
-$canonical = 'https://landing-page-nur-811a.vercel.app/blog/' . $article['slug'];
+$canonical = 'https://nur-muhammad3.vercel.app/blog/' . $article['slug'];
 $coverExtension = isset($article['cover_file']) ? 'jpg' : 'svg';
 $coverUrl = $canonical . '/cover.' . $coverExtension;
 $publishedAt = $article['published_at'] ?? '2026-10-29T10:00:00+06:00';
@@ -19,7 +19,7 @@ $structuredData = [
     'author' => [
         '@type' => 'Person',
         'name' => 'Nur Muhammad',
-        'url' => 'https://landing-page-nur-811a.vercel.app/#about',
+        'url' => 'https://nur-muhammad3.vercel.app/#about',
         'sameAs' => [
             'https://www.facebook.com/share/1FBv45rXjp/',
             'https://www.instagram.com/km_nurmuhammad_/',
@@ -29,7 +29,7 @@ $structuredData = [
     'publisher' => [
         '@type' => 'Person',
         'name' => 'Nur Muhammad',
-        'url' => 'https://landing-page-nur-811a.vercel.app/',
+        'url' => 'https://nur-muhammad3.vercel.app/',
     ],
     'mainEntityOfPage' => $canonical,
 ];
