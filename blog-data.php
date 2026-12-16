@@ -538,4 +538,4 @@ SVG,
         ],
     ],];
 
-return $posts + (require __DIR__ . '/jewellery-blog-data.php') + (require __DIR__ . '/analytics-blog-data.php') + (require __DIR__ . '/whatsapp-blog-data.php') + (require __DIR__ . '/meta-lead-ads-blog-data.php') + (require __DIR__ . '/email-welcome-series-bangladesh-small-business-blog-data.php') + (require __DIR__ . '/short-video-content-plan-small-business-bangladesh-blog-data.php');
+return $posts + (require __DIR__ . '/jewellery-blog-data.php') + (require __DIR__ . '/analytics-blog-data.php') + (require __DIR__ . '/whatsapp-blog-data.php') + (require __DIR__ . '/meta-lead-ads-blog-data.php') + (require __DIR__ . '/email-welcome-series-bangladesh-small-business-blog-data.php') + (require __DIR__ . '/short-video-content-plan-small-business-bangladesh-blog-data.php') + (require __DIR__ . '/service-landing-page-contact-form-bangladesh-blog-data.php');
